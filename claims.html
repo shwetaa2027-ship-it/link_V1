@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Claims Center | Links Insurance</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+    <header class="site-header"><a class="brand" href="index.html"><b>LINKS</b><span>INSURANCE<br>SERVICES,
+                INC.</span></a><button class="menu-toggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+        <nav class="nav"><a href="index.html">Home</a><a href="about.html">About</a><a href="news.html">News &amp;
+                Insights</a><a class="active" href="claims.html">Claims</a><a href="certificate.html">Certificate
+                Portal</a><a href="contact.html">Contact Us</a></nav><a class="button button-gradient header-claim"
+            href="claims.html">Claim</a>
+    </header>
+    <main>
+        <section class="claims-intro">
+            <div class="wrap split">
+                <div><span class="eyebrow">LINKS INSURANCE / CLAIMS CENTER</span>
+                    <h1>Claims</h1>
+                    <p>Report a loss with the information our claims team needs to get started. Complete the form and
+                        include relevant details for the incident, vehicle, cargo, and people involved.</p>
+                    <div class="contact-inline"><span><b>CLAIMS SUPPORT</b><a
+                                href="tel:9253615185">925-361-5185</a></span><a
+                            href="mailto:info@linksinsurance.net">info@linksinsurance.net</a></div>
+                </div>
+                <div class="claims-art">
+                    <div class="truck-art">
+                        <div class="truck-trailer"></div>
+                        <div class="truck-cab"><i></i></div>
+                        <div class="wheel w1"></div>
+                        <div class="wheel w2"></div>
+                        <div class="wheel w3"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="steps">
+            <div class="wrap grid three">
+                <div><b>01</b><span><strong>Report the loss</strong><small>Enter date, time and location</small></span>
+                </div>
+                <div><b>02</b><span><strong>Add details</strong><small>Vehicles, driver and incident</small></span>
+                </div>
+                <div><b>03</b><span><strong>Review &amp; sign</strong><small>Confirm information is
+                            correct</small></span></div>
+            </div>
+        </section>
+        <section class="section section-soft">
+            <div class="wrap">
+                <h2>Claim Form — Links Insurance Services, Inc.</h2>
+                <p class="lead">6200 Village Parkway, Suite #203, Dublin, CA 94568 · Phone: 925-361-5185 · Fax:
+                    925-556-1636</p>
+                <form id="claim-form" class="claim-form">
+                    <fieldset>
+                        <legend>01 &nbsp; Loss details</legend>
+                        <div class="form-grid"><label>Date of Loss *<input required type="date"
+                                    name="lossDate"></label><label>Time Approx. *<input required type="time"
+                                    name="lossTime"></label><label>Today's Date *<input required type="date"
+                                    name="today"></label><label>Claim Type *<select required>
+                                    <option value="">Select</option>
+                                    <option>Auto Liability</option>
+                                    <option>Physical Damage</option>
+                                    <option>Cargo</option>
+                                    <option>General Liability</option>
+                                </select></label></div>
+                    </fieldset>
+                    <fieldset>
+                        <legend>02 &nbsp; Our customer information</legend>
+                        <div class="form-grid"><label class="span2">Insured *<input required
+                                    placeholder="Business / insured name"></label><label class="span2">Contact Name
+                                &amp; Phone *<input required
+                                    placeholder="Name and best contact number"></label><label>Truck VIN (last 5
+                                digits)<input maxlength="5" placeholder="Last 5 digits"></label><label>Truck Year<input
+                                    placeholder="Select year"></label><label>Truck Make<input
+                                    placeholder="Select make"></label><label>Truck Damaged? <select>
+                                    <option>Select</option>
+                                    <option>Yes</option>
+                                    <option>No</option>
+                                </select></label><label class="span2">Loss Location (Hwy or Ave)<input
+                                    placeholder="Street / highway / avenue"></label><label>Nearest City<input
+                                    placeholder="City"></label><label>State<input placeholder="State"></label></div>
+                    </fieldset>
+                    <fieldset>
+                        <legend>03 &nbsp; Police &amp; driver information</legend>
+                        <div class="form-grid"><label>Police Report / Case #<input
+                                    placeholder="Report or case number"></label><label>Police Officer Name / ID /
+                                Phone<input placeholder="Officer details"></label><label>Driver Name *<input required
+                                    placeholder="Full legal name"></label><label>Driver License #<input
+                                    placeholder="License number"></label><label>Date of Birth<input
+                                    type="date"></label><label>Phone # *<input required type="tel"
+                                    placeholder="Driver phone"></label><label class="span3">Present Location of Damaged
+                                Vehicle<input placeholder="Address / facility / yard"></label></div>
+                    </fieldset>
+                    <fieldset>
+                        <legend>04 &nbsp; What happened</legend><label>Describe what happened *<textarea required
+                                rows="5"
+                                placeholder="Include how the accident happened, sequence of events and relevant details."></textarea></label>
+                        <div class="form-grid"><label>Cargo claim details<input
+                                    placeholder="Commodity / product location"></label><label>Load type<select>
+                                    <option>Choose load type</option>
+                                    <option>Reefer</option>
+                                    <option>Dry</option>
+                                </select></label></div>
+                    </fieldset>
+                    <fieldset>
+                        <legend>05 &nbsp; Other party / claimant information</legend>
+                        <div class="form-grid"><label>Other Party Name<input
+                                    placeholder="Full name"></label><label>Phone<input type="tel"
+                                    placeholder="Phone number"></label><label>Email / Fax<input
+                                    placeholder="Email address or fax"></label><label>Name of Insurance Company<input
+                                    placeholder="Insurer"></label><label>Claim #<input
+                                    placeholder="Claim number"></label><label>Policy #<input
+                                    placeholder="Policy number"></label></div>
+                    </fieldset>
+                    <fieldset>
+                        <legend>06 &nbsp; Witness information</legend>
+                        <div class="form-grid"><label>Witness Name<input
+                                    placeholder="Full name"></label><label>Phone<input type="tel"
+                                    placeholder="Phone number"></label><label>Email / Fax<input
+                                    placeholder="Email or fax"></label></div>
+                    </fieldset>
+                    <fieldset>
+                        <legend>07 &nbsp; Certification &amp; signature</legend>
+                        <p>I certify under penalty of perjury under the laws of the United States of America that the
+                            above information is true and correct.</p>
+                        <div class="form-grid"><label class="span2">Signature *<input required
+                                    placeholder="Type full name / authorized signature"></label><label>Name of person
+                                filling the form *<input required placeholder="Full name"></label><label>Date *<input
+                                    required type="date"></label></div>
+                    </fieldset>
+                    <div class="submit-panel">
+                        <div><span class="eyebrow aqua">READY TO SEND YOUR CLAIM?</span>
+                            <h2>Review every required field before submitting.</h2>
+                            <p>Make sure the incident description is complete. Our team will follow up with you.</p>
+                        </div><button class="button button-gradient" type="submit">Submit Claim</button>
+                        <p class="form-status" aria-live="polite"></p>
+                    </div>
+                </form>
+            </div>
+        </section>
+    </main>
+    <footer class="footer">
+        <div class="wrap footer-grid">
+            <div><a class="brand brand-light" href="index.html"><b>LINKS</b><span>INSURANCE</span></a>
+                <p>California License #0E32707</p>
+            </div>
+            <div><b>QUICK LINKS</b>
+                <p><a href="index.html">Home</a> · <a href="about.html">What We Offer</a> · <a href="news.html">News
+                        &amp; Insights</a></p>
+            </div>
+            <div><b>CONTACT LINKS INSURANCE</b>
+                <p>info@linksinsurance.net<br>925-361-5185 · 925-556-1636</p>
+            </div>
+        </div>
+        <div class="wrap copyright">© Links Insurance</div>
+    </footer>
+</body>
+
+</html>

@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Links Insurance customer portal sign in.">
+  <title>Customer Portal | Links Insurance</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body class="new-portal-page">
+  <main class="portal-login-shell">
+    <div class="portal-brand"><a href="index.html" aria-label="Links Insurance home"><b>LINKS</b><small>INSURANCE</small></a><span>CUSTOMER PORTAL</span></div>
+    <div class="portal-login-grid">
+      <section class="portal-welcome">
+        <span class="portal-kicker">YOUR COVERAGE. YOUR CONTROL.</span>
+        <h1>Your insurance,<br><em>all in one place.</em></h1>
+        <div class="portal-accent"></div>
+        <p>Manage your policies, certificates, claims,<br class="wide-only"> and more — anytime, anywhere.</p>
+        <div class="portal-truck-image" role="img" aria-label="Blue tractor trailer on the road"></div>
+        <small class="portal-copyright">© Links Insurance. All rights reserved.</small>
+      </section>
+      <section class="portal-login-panel">
+        <div class="portal-login-card">
+          <div class="portal-card-accent"></div>
+          <h2>Welcome to <span>Insured Portal</span></h2>
+          <p>Sign in to access your account.</p>
+          <form id="new-portal-form" class="new-portal-form">
+            <label>Username<input name="username" autocomplete="username" placeholder="Enter your username" required></label>
+            <label>Password<span class="portal-password-wrap"><input id="portal-password" name="password" type="password" autocomplete="current-password" placeholder="Enter your password" required><button type="button" class="password-toggle" aria-label="Show password" aria-pressed="false">◉</button></span></label>
+            <a class="portal-forgot" href="mailto:info@linksinsurance.net?subject=Customer%20Portal%20Password%20Help">Forgot Password?</a>
+            <button class="portal-login-button" type="submit">LOG IN <span>→</span></button>
+            <div class="portal-secure"><span>◇</span><div><b>Secure Access</b><small>Your information is protected and encrypted.</small></div></div>
+            <p class="portal-login-status" aria-live="polite"></p>
+          </form>
+        </div>
+        <div class="portal-support">Need help signing in? <a href="contact.html">Contact Support</a></div>
+      </section>
+    </div>
+  </main>
+</body>
+</html>
