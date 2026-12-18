@@ -1809,3 +1809,7 @@ h3 {
 .falcon-showcase::before{display:none!important}.falcon-truck{inset:0!important;border-radius:0!important;background-image:url('assets/svg-image-07.png');background-position:center;background-size:contain;background-repeat:no-repeat;background-color:#c9eafa;box-shadow:none}
 @media(max-width:820px){.falcon-truck{inset:0!important;background-size:contain}}
 .falcon-card{width:min(100%,1100px)}
+/* Shorter homepage hero */
+.home-hero{min-height:540px;padding-block:48px}
+@media(max-width:1000px){.home-hero{min-height:500px;padding-block:42px}}
+@media(max-width:760px){.home-hero{min-height:0;padding-block:42px}}
